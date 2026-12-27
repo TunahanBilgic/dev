@@ -25,14 +25,15 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 5 # leave blank to include all the blog posts
 ---
-<h2>
-Hello everyone! 
-</h2>
-
 <h3>
-<br>I'm an industrial engineer in data science, passionate about coding, optimization, and learning new technologies.
-<br>For my portfolio: <a href='/portfolio/'>Portfolio</a>
+Hello everyone! 
 </h3>
 
-<br>For my CV: <a href='/cv/'>CV</a>
+<h4>
+<br>I'm an industrial engineer in data science, passionate about coding, optimization, and learning new technologies.
+<br>For my portfolio: <a href='/portfolio/'>Portfolio</a>
+</h4>
 
+<h4>
+<br>For my CV: <a href='/cv/'>CV</a>
+</h4>
