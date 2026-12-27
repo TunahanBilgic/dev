@@ -25,10 +25,10 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 5 # leave blank to include all the blog posts
 ---
-
-Hello everyone! I'm an industrial engineer in data science, passionate about coding, optimization, and learning new technologies.
+<h2>
+Hello everyone! <br>I'm an industrial engineer in data science, passionate about coding, optimization, and learning new technologies.
 
 For my portfolio: <a href='/portfolio/'>Portfolio</a>
-
+</h2>
 For my CV: <a href='/cv/'>CV</a>
 
