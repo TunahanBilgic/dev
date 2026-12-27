@@ -29,11 +29,10 @@ latest_posts:
 Hello everyone! 
 </h3>
 
-<h4>
+<h3>
 <br>I'm an industrial engineer in data science, passionate about coding, optimization, and learning new technologies.
-<br>For my portfolio: <a href='/portfolio/'>Portfolio</a>
-</h4>
 
-<h4>
+<br>For my portfolio: <a href='/portfolio/'>Portfolio</a>
+
 <br>For my CV: <a href='/cv/'>CV</a>
-</h4>
+</h3>
