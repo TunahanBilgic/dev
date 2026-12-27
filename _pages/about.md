@@ -26,9 +26,13 @@ latest_posts:
   limit: 5 # leave blank to include all the blog posts
 ---
 <h2>
-Hello everyone! <br>I'm an industrial engineer in data science, passionate about coding, optimization, and learning new technologies.
-
-For my portfolio: <a href='/portfolio/'>Portfolio</a>
+Hello everyone! 
 </h2>
-For my CV: <a href='/cv/'>CV</a>
+
+<h3>
+<br>I'm an industrial engineer in data science, passionate about coding, optimization, and learning new technologies.
+<br>For my portfolio: <a href='/portfolio/'>Portfolio</a>
+</h3>
+
+<br>For my CV: <a href='/cv/'>CV</a>
 
