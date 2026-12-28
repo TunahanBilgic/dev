@@ -31,8 +31,11 @@ Hello everyone!
 
 <h3>
 <br>I'm an industrial engineer in data science, passionate about coding, optimization, and learning new technologies.
+</h3>
 
-<br>For my portfolio: <a href='/portfolio/'>Portfolio</a>
+<br><br>
+<h4>
+For my portfolio: <a href='/portfolio/'>Portfolio</a>
 
 <br>For my CV: <a href='/cv/'>CV</a>
-</h3>
+</h4>
