@@ -36,6 +36,6 @@ Hello everyone!
 <br><br>
 <h4>
 For my portfolio: <a href='/portfolio/'>Portfolio</a>
-<br>
-<br>For my CV: <a href='/cv/'>CV</a>
+<br><br>
+For my CV: <a href='/cv/'>CV</a>
 </h4>
